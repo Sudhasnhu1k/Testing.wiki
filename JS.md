@@ -1,4 +1,4 @@
-### hoisting in JS?
+### hoisting in JS? Jump to bottom
 
    1. Hoisting in JavaScript is a process in which all the Variables, Functions and Class defination are declared BEFORE execution of the code 
 3. Variables are initialised to UNDEFINED when they are declared and Function defination is storedAS IT IS.
