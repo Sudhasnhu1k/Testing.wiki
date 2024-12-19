@@ -28,11 +28,11 @@
 	 Memorization in JavaScript is a technique used to optimize functions by caching the results of expensive function calls and returning the cached result when the same inputs occur again. 
 
 ### Scope and Lexical concept
-    Scope: where you can access the value of our function in our code
-    Lexical environment is a place where variables and functions live or physically present during the program execution.
+Scope: where you can access the value of our function in our code
+Lexical environment is a place where variables and functions live or physically present during the program execution.
   
-    Lexical environment = execution context(EC) Local Memory + Reference to Lexical Environment of its parent.
+Lexical environment = execution context(EC) Local Memory + Reference to Lexical Environment of its parent.
   
-    Lexical Environment of its parent is the scope where a function is physically present or defined.  So, suppose a function x(), is defined and invoked in the GEC, when function x()'s EC is pushed  in the call stack, it stores a reference to its parent's lexical environment i.e. the GEC's memory.
+Lexical Environment of its parent is the scope where a function is physically present or defined.  So, suppose a function x(), is defined and invoked in the GEC, when function x()'s EC is pushed  in the call stack, it stores a reference to its parent's lexical environment i.e. the GEC's memory.
 
-    Whenever a new Execution Context is pushed in the Call Stack it holds a reference to the Lexical Environment of its parent, i.e. the execution context(EC) memory from where it was invoked.  
+Whenever a new Execution Context is pushed in the Call Stack it holds a reference to the Lexical Environment of its parent, i.e. the execution context(EC) memory from where it was invoked.
