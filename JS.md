@@ -1,4 +1,4 @@
-### hoisting in JS? [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+### 1. hoisting in JS? [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
    1. Hoisting in JavaScript is a process in which all the Variables, Functions and Class defination are declared BEFORE execution of the code 
 3. Variables are initialised to UNDEFINED when they are declared and Function defination is storedAS IT IS.
@@ -6,7 +6,7 @@
 5. UNDEFINED means Variable has been declared but value is not ASSIGNED but NOT DEFINED means Variables is NOT DECLARED.
 6. When we assign Variable to a Function defination, we CAN NOT call this Variable as Function BEFORE declaration as it will behave as Variable with UNDEFINED value.
 
-### Closure definition:  [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+### 2. Closure definition:  [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
   Closure definition: a function bound together with its lexical environment is known as Closure. This means an inner nested function has access to its parents' lexical scope, and is able to remember variables the were declared in that environment, even after that functions has been removed from the call stack.   
 
@@ -27,7 +27,7 @@
 
 	 Memorization in JavaScript is a technique used to optimize functions by caching the results of expensive function calls and returning the cached result when the same inputs occur again. 
 
-### Scope and Lexical concept  [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+### 3. Scope and Lexical concept  [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 Scope: where you can access the value of our function in our code
 Lexical environment is a place where variables and functions live or physically present during the program execution.
   
@@ -37,7 +37,7 @@ Lexical Environment of its parent is the scope where a function is physically pr
 
 Whenever a new Execution Context is pushed in the Call Stack it holds a reference to the Lexical Environment of its parent, i.e. the execution context(EC) memory from where it was invoked.
 
-### Let, Var, Const
+### 4. Let, Var, Const
 
 ![Let VAr const](https://www.google.com/url?sa=i&url=https%3A%2F%2Frixong.medium.com%2Fvar-let-and-const-28ab64ac2460&psig=AOvVaw0VL_KlECDNi7A73B_eBadc&ust=1734680283394000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCLjywZeqs4oDFQAAAAAdAAAAABAI)
 
