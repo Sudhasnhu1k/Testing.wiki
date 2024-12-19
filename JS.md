@@ -39,22 +39,6 @@ Whenever a new Execution Context is pushed in the Call Stack it holds a referenc
 
 ### Let, Var, Const
 
-<html>
-<body>
-<!--StartFragment-->
-var | let | const
--- | -- | --
-The scope of a var variable is functional or global scope. | The scope of a let variable is block scope. | The scope of a const variable is block scope.
-It can be updated and re-declared in the same scope. | It can be updated but cannot be re-declared in the same scope. | It can neither be updated or re-declared in any scope.
-It can be declared without initialization. | It can be declared without initialization. | It cannot be declared without initialization.
-It can be accessed without initialization as its default value is “undefined”. | It cannot be accessed without initialization otherwise it will give ‘referenceError’. | It cannot be accessed without initialization, as it cannot be declared without initialization
-
-<!--EndFragment-->
-</body>
-</html>var	let	const
-The scope of a [var](https://www.geeksforgeeks.org/javascript-var/) variable is functional or global scope.	The scope of a [let](https://www.geeksforgeeks.org/javascript-let/) variable is block scope.	The scope of a [const](https://www.geeksforgeeks.org/javascript-const/) variable is block scope.
-It can be updated and re-declared in the same scope.	It can be updated but cannot be re-declared in the same scope.	It can neither be updated or re-declared in any scope.
-It can be declared without initialization.	It can be declared without initialization.	It cannot be declared without initialization.
-It can be accessed without initialization as its default value is “undefined”.	It cannot be accessed without initialization otherwise it will give ‘referenceError’.	It cannot be accessed without initialization, as it cannot be declared without initialization
+![Let VAr const](https://www.google.com/url?sa=i&url=https%3A%2F%2Frixong.medium.com%2Fvar-let-and-const-28ab64ac2460&psig=AOvVaw0VL_KlECDNi7A73B_eBadc&ust=1734680283394000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCLjywZeqs4oDFQAAAAAdAAAAABAI)
 
 
