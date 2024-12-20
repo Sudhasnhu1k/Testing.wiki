@@ -18,11 +18,11 @@
 
 #### Currying [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
-	Currying is a functional programming technique that involves breaking down a function that takes multiple arguments into a series of functions that take one argument each. This creates a chain of functions, where each function returns another function until the final result is achieved.
+Currying is a functional programming technique that involves breaking down a function that takes multiple arguments into a series of functions that take one argument each. This creates a chain of functions, where each function returns another function until the final result is achieved.
 
-    ####  Memorization [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+####  Memorization [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
-	 Memorization in JavaScript is a technique used to optimize functions by caching the results of expensive function calls and returning the cached result when the same inputs occur again. 
+Memorization in JavaScript is a technique used to optimize functions by caching the results of expensive function calls and returning the cached result when the same inputs occur again. 
 
 ### 3. Scope and Lexical concept[^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 Scope: where you can access the value of our function in our code
