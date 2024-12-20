@@ -15,8 +15,8 @@
 1> Currying
 2> memoryize
 3> SetTimeouts
-	
-    #### Currying [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+
+#### Currying [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
 	Currying is a functional programming technique that involves breaking down a function that takes multiple arguments into a series of functions that take one argument each. This creates a chain of functions, where each function returns another function until the final result is achieved.
 
