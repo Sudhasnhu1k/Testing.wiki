@@ -59,7 +59,7 @@ Lazy Loading
 A library for reactive programming using observables, which makes it easier to handle asynchronous data streams like user inputs, HTTP requests, or real-time updates.
 Manages complex event interactions (debouncing, throttling)
 
-### 8. Observable:
+### 8. Observable  [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
 An Observable is a unique Object similar to a Promise that can help manage async code. Observables are not part of the JavaScript language so we need to rely on a popular Observable library called RxJS. The observables are created using new keyword.
 
@@ -68,7 +68,7 @@ Observer:
 is a collection of callbacks that knows how to listen to values delivered by the Observable.
 
 
-### 9. Promise
+### 9. Promise  [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
 The promise is created with a callback function that takes two parameters: resolve and reject. The callback function is responsible for doing something asynchronous, which may succeed or fail. If the operation succeeds, the resolve function is called with the value. If the operation fails, the reject function is called with the reason.
 
