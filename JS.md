@@ -54,12 +54,13 @@ Image Optimization
 Code Splitting
 Lazy Loading
 
-## 7. RxJS (Reactive Extensions for JavaScript) [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+### 7. RxJS (Reactive Extensions for JavaScript) [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
 A library for reactive programming using observables, which makes it easier to handle asynchronous data streams like user inputs, HTTP requests, or real-time updates.
 Manages complex event interactions (debouncing, throttling)
 
-##
+### Observable: represents the idea of an invokable collection of future values or events.
+Observer: is a collection of callbacks that knows how to listen to values delivered by the Observable.
 
 
 
