@@ -27,7 +27,7 @@
 
 	 Memorization in JavaScript is a technique used to optimize functions by caching the results of expensive function calls and returning the cached result when the same inputs occur again. 
 
-### 3. Scope and Lexical concept  [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+### 3. Scope and Lexical concept[^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 Scope: where you can access the value of our function in our code
 Lexical environment is a place where variables and functions live or physically present during the program execution.
   
@@ -37,8 +37,31 @@ Lexical Environment of its parent is the scope where a function is physically pr
 
 Whenever a new Execution Context is pushed in the Call Stack it holds a reference to the Lexical Environment of its parent, i.e. the execution context(EC) memory from where it was invoked.
 
-### 4. Let, Var, Const
+### 4. Let, Var, Const [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
-![Let VAr const](https://www.google.com/url?sa=i&url=https%3A%2F%2Frixong.medium.com%2Fvar-let-and-const-28ab64ac2460&psig=AOvVaw0VL_KlECDNi7A73B_eBadc&ust=1734680283394000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCLjywZeqs4oDFQAAAAAdAAAAABAI)
+
+### 5.undefined vs not defined in JS [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+
+Undefined is a Special Placeholder which is used to reserve memory for the variables in the memory creation phase. Even before a single line of code is executed JS engine assigns undefined to the variables.
+
+Not Defined means if we try to console or access any variable which is not declared in the code then we get Not Defined error.
+
+### 6. Application Optimization [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+
+Pagination and Infinite Scroll
+Debounce User Input
+Image Optimization
+Code Splitting
+Lazy Loading
+
+## 7. RxJS (Reactive Extensions for JavaScript) [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+
+A library for reactive programming using observables, which makes it easier to handle asynchronous data streams like user inputs, HTTP requests, or real-time updates.
+Manages complex event interactions (debouncing, throttling)
+
+##
+
+
+
 
 
