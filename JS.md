@@ -46,9 +46,13 @@ Not Defined means if we try to console or access any variable which is not decla
 ### 6. Application Optimization [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
 Pagination and Infinite Scroll
+
 Debounce User Input
+
 Image Optimization
+
 Code Splitting
+
 Lazy Loading
 
 ### 7. RxJS (Reactive Extensions for JavaScript) [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
