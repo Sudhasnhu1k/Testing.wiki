@@ -68,10 +68,19 @@ Observer:
 is a collection of callbacks that knows how to listen to values delivered by the Observable.
 
 
-### 9. Promise  [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+### 9. Promise [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
 The promise is created with a callback function that takes two parameters: resolve and reject. The callback function is responsible for doing something asynchronous, which may succeed or fail. If the operation succeeds, the resolve function is called with the value. If the operation fails, the reject function is called with the reason.
 
 The promise.then() method is used to handle the promise's fulfillment. The then() method takes a callback function that is called with the value of the fulfilled promise. The promise.catch() method is used to handle the promise's rejection. The catch() method takes a callback function that is called with the reason of the rejected promise.
+
+### Introduction [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+
+My name is Sudhanshu Kumar, and I have 3.8 years of experience in software development. Currently, I am working with Accenture as an Angular Developer, where I have been involved in designing and developing a wide range of software applications using technologies such as Angular, TypeScript, HTML, CSS, Git, and Jenkins.
+
+I have gained  experience in building scalable and high-performing web applications. I have had the opportunity to work in agile teams, collaborating closely with cross-functional teams to ensure timely delivery and high-quality solutions. I also support my team in deployment-related activities, helping to ensure smooth and efficient deployment processes.
+
+I am very excited about the opportunity to contribute to Infosys and further develop my skills in a challenging and dynamic environment
+
 
 
