@@ -11,13 +11,10 @@
   Closure definition: a function bound together with its lexical environment is known as Closure. This means an inner nested function has access to its parents' lexical scope, and is able to remember variables the were declared in that environment, even after that functions has been removed from the call stack.   
 
   * Uses of Closure
-    1> Module Design Parent
-    2> Currying
-    3> Functions like "once"
-    4> memoryize
-    5> SetTimeouts
-    6> Maintaining state in async world
-    7> Iterators
+
+1> Currying
+2> memoryize
+3> SetTimeouts
 	
     #### Currying [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
