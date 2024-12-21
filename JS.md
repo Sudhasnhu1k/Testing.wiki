@@ -75,6 +75,10 @@ The promise is created with a callback function that takes two parameters: resol
 
 The promise.then() method is used to handle the promise's fulfillment. The then() method takes a callback function that is called with the value of the fulfilled promise. The promise.catch() method is used to handle the promise's rejection. The catch() method takes a callback function that is called with the reason of the rejected promise.
 
+### Async Await:[^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+
+Async await is a modern JavaScript feature used to handle asynchronous operations, providing syntactic sugar over promises by allowing asynchronous code to be written in a synchronous-like manner
+
 ### Introduction [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
 My name is Sudhanshu Kumar, and I have 3.8 years of experience in software development. Currently, I am working with Accenture as an Angular Developer, where I have been involved in designing and developing a wide range of software applications using technologies such as Angular, TypeScript, HTML, CSS, Git, and Jenkins.
