@@ -79,6 +79,28 @@ The promise.then() method is used to handle the promise's fulfillment. The then(
 
 Async await is a modern JavaScript feature used to handle asynchronous operations, providing syntactic sugar over promises by allowing asynchronous code to be written in a synchronous-like manner
 
+
+### Relative, Absolute [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+
+Relative: Positioned relative to its normal position.
+
+Absolute: Positioned relative to the nearest positioned ancestor.
+
+Fixed: Positioned relative to the viewport and doesn’t scroll.
+
+### What is the box model in CSS?[^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+
+
+Describes how an element’s size is calculated using:
+
+Content
+
+Padding
+
+Border
+
+Margin
+
 ### Introduction [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
 My name is Sudhanshu Kumar, and I have 3.8 years of experience in software development. Currently, I am working with Accenture as an Angular Developer, where I have been involved in designing and developing a wide range of software applications using technologies such as Angular, TypeScript, HTML, CSS, Git, and Jenkins.
