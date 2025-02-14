@@ -5,7 +5,7 @@ The doctype in HTML is a declaration that tells a web browser which version of H
 * Prevents browsers from switching to "quirks mode" (an outdated rendering mode for older websites).
 * Establishes a foundation for modern web development practices.
 
-### 2. What are semantic elements in HTML5? 
+### 2. What are semantic elements in HTML5? [^](https://github.com/Sudhasnhu1k/Testing/wiki#wiki-pages-box)
 Semantic elements in HTML5 clearly describe their meaning and purpose to both developers and browsers. They indicate the role of the content enclosed within the tags. Non-semantic: <div> and <span> do not provide information about their content.
 Semantic: <header>, <footer>, <article>, etc., explicitly define their purpose.
 
@@ -23,7 +23,7 @@ Semantic: <header>, <footer>, <article>, etc., explicitly define their purpose.
 1. Enhanced SEO: Search engines can efficiently index content due to its explicit structure.
 1. Improved Code Readability: Developers can easily identify the purpose of each section.
 
-### 3. difference between block and inline elements?
+### 3. difference between block and inline elements? [^](https://github.com/Sudhasnhu1k/Testing/wiki#wiki-pages-box)
 <html>
 <body>
 <!--StartFragment--><p data-start="2499" data-end="2516"><strong data-start="2499" data-end="2514">Definition:</strong></p><ul data-start="2517" data-end="2709"><li data-start="2517" data-end="2614"><strong data-start="2519" data-end="2538">Block Elements:</strong> Always start on a new line and take up the full width of their container.</li><li data-start="2615" data-end="2709"><strong data-start="2617" data-end="2637">Inline Elements:</strong> Do not start on a new line and only take up as much width as necessary.</li></ul><p data-start="2711" data-end="2742"><strong data-start="2711" data-end="2742">Examples of block elements:</strong></p><ul data-start="2743" data-end="2908"><li data-start="2743" data-end="2785"><code data-start="2745" data-end="2752">&lt;div&gt;</code>: A container for other elements.</li><li data-start="2786" data-end="2818"><code data-start="2788" data-end="2793">&lt;p&gt;</code>: Represents a paragraph.</li><li data-start="2819" data-end="2856"><code data-start="2821" data-end="2834">&lt;h1&gt; - &lt;h6&gt;</code>: Represents headings.</li><li data-start="2857" data-end="2908"><code data-start="2859" data-end="2870">&lt;article&gt;</code>, <code data-start="2872" data-end="2883">&lt;section&gt;</code>, <code data-start="2885" data-end="2895">&lt;header&gt;</code>, <code data-start="2897" data-end="2907">&lt;footer&gt;</code>.</li></ul><p data-start="2910" data-end="2942"><strong data-start="2910" data-end="2942">Examples of inline elements:</strong></p><ul data-start="2943" data-end="3120"><li data-start="2943" data-end="2994"><code data-start="2945" data-end="2953">&lt;span&gt;</code>: A container for text or inline content.</li><li data-start="2995" data-end="3027"><code data-start="2997" data-end="3002">&lt;a&gt;</code>: Represents a hyperlink.</li><li data-start="3028" data-end="3066"><code data-start="3030" data-end="3037">&lt;img&gt;</code>: Represents an inline image.</li><li data-start="3067" data-end="3120"><code data-start="3069" data-end="3079">&lt;strong&gt;</code>, <code data-start="3081" data-end="3087">&lt;em&gt;</code>, <code data-start="3089" data-end="3094">&lt;b&gt;</code>, <code data-start="3096" data-end="3101">&lt;i&gt;</code>: For text styling.</li></ul>
@@ -31,25 +31,26 @@ Semantic: <header>, <footer>, <article>, etc., explicitly define their purpose.
 <!--EndFragment-->
 </body>
 </html>
-### 4. Datalist tag?
+### 4. Datalist tag? [^](https://github.com/Sudhasnhu1k/Testing/wiki#wiki-pages-box)
 
 The <datalist> tag is used to provide an autocomplete feature for input fields by defining a list of predefined options. It enhances the user experience by suggesting valid values.
 
-### 5. difference between class and id attributes?
+### 5. difference between class and id attributes? [^](https://github.com/Sudhasnhu1k/Testing/wiki#wiki-pages-box)
 
 * The class attribute is used to assign one or more class names to an element, which can be shared among multiple elements.
 * The id attribute assigns a unique identifier to a single element.
 
-### 6. Tag and Element Diff
+### 6. Tag and Element Diff [^](https://github.com/Sudhasnhu1k/Testing/wiki#wiki-pages-box)
 * Tag: A tag is a part of HTML syntax used to define elements. Tags are enclosed in angle brackets.
 * Element: An element consists of a start tag, content, and an end tag. For example, <p>This is a paragraph.</p> is a paragraph element.
 
-### 7. Attributes in HTML?
+### 7. Attributes in HTML? [^](https://github.com/Sudhasnhu1k/Testing/wiki#wiki-pages-box)
 Attributes provide additional information about HTML elements. They are included within the opening tag and usually come in name-value pairs, like name=”value”.
 
 For example, in <a href=”https://www.example.com”>Link</a>, href is an attribute specifying the URL of the link.
 
-### 8. Data attributes in HTML?
+### 8. Data attributes in HTML? [^](https://github.com/Sudhasnhu1k/Testing/wiki#wiki-pages-box)
+
 Data attributes in HTML are custom attributes that start with data- and allow you to store extra information on HTML elements. They are often used to embed custom data that can be accessed via JavaScript.
 
  `<div data-user-id="12345" data-role="admin">User Info</div>`
@@ -58,13 +59,14 @@ Data attributes in HTML are custom attributes that start with data- and allow yo
 `console.log(div.dataset.userId); // Outputs: 12345`
 `console.log(div.dataset.role);   // Outputs: admin`
 
-### 8. Margin and Padding?
+### 8. Margin and Padding? [^](https://github.com/Sudhasnhu1k/Testing/wiki#wiki-pages-box)
+
 * Margin is used to create space around elements and padding is used to create space around elements inside the border.
 * We can set the margin property to auto but we cannot set the padding property to auto.
 * In Margin property we can allow negative or float number but in padding we cannot allow negative values.
 * Margin and padding target all the 4 sides of the element. Margin and padding will work without the border property also. The difference will be more clear with the following example.
 
-### 9. CSS Box Model?
+### 9. CSS Box Model? [^](https://github.com/Sudhasnhu1k/Testing/wiki#wiki-pages-box)
 
 The CSS box model is a container that contains multiple properties including borders, margin, padding, and the content itself. It is used to create the design and layout of web pages. It can be used as a toolkit for customizing the layout of different elements. The web browser renders every element as a rectangular box according to the CSS box model.
 Box-Model has multiple properties in CSS. 
@@ -74,15 +76,15 @@ Box-Model has multiple properties in CSS.
 * padding
 * Content
 
-### 10.  Display: none and visibility: hidden?
+### 10.  Display: none and visibility: hidden? [^](https://github.com/Sudhasnhu1k/Testing/wiki#wiki-pages-box)
 
 Both of the property is quite useful in CSS. The visibility: “hidden”; property is used to specify whether an element is visible or not in a web document but the hidden elements take up space in the web document. The visibility is a property in CSS that specifies the visibility behavior of an element and display: “none” property is used to specify whether an element is exist or not on the website.
 
-### 11. Z-index
+### 11. Z-index [^](https://github.com/Sudhasnhu1k/Testing/wiki#wiki-pages-box)
 
 The z-index property is used to displace elements on the z-axis i.e in or out of the screen. It is used to define the order of elements if they overlap with each other.
 
-### 12. CSS flexbox?
+### 12. CSS flexbox? [^](https://github.com/Sudhasnhu1k/Testing/wiki#wiki-pages-box)
 
 It is also called a flexible box model. It is basically a layout model that provides an easy and clean way to arrange items within a container. Flexbox is different from the block model which is vertically biased and the inline which is horizontally biased.
 
@@ -102,7 +104,7 @@ Flex Properties:
 * align-items
 * align-content
 
-### 13. flexbox and grid?
+### 13. flexbox and grid? [^](https://github.com/Sudhasnhu1k/Testing/wiki#wiki-pages-box)
 
  Dimensionality and Flexibility:
 
@@ -119,6 +121,6 @@ Alignment:
 * Flex Container is the parent element while Flex Item represents the children. The Flex Container can ensure balanced representation by adjusting item dimensions. This allows developers to design for fluctuating screen sizes.
 * Grid supports both implicit and explicit content placement. Its inbuilt automation allows it to automatically extend line items and copy values into the new creation from the preceding item.
 
-### 14. @keframes used for?
+### 14. @keframes used for? [^](https://github.com/Sudhasnhu1k/Testing/wiki#wiki-pages-box)
 
 Keyframes are the foundations with the help of which CSS Animations works. They define the display of the animation at the respective stages of its whole duration. For example: In the following code, the paragraph changes its color with time. At 0% completion, it is red, at 50% completion it is of orange color and at full completion i.e. at 100%, it is brown.
