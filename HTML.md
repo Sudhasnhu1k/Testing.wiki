@@ -1,4 +1,4 @@
-### 1. What is DOCTYPE HTML? [^](https://github.com/Sudhasnhu1k/Testing/HTML#wiki-pages-box)
+### 1. What is DOCTYPE HTML? [^](https://github.com/Sudhasnhu1k/Testing/wiki/HTML#wiki-pages-box)
 [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
 The doctype in HTML is a declaration that tells a web browser which version of HTML a document is written in. It's also known as the document type declaration (DTD). It helps the browser render the page correctly by ensuring compatibility with the HTML standards.
