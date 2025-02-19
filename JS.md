@@ -39,9 +39,9 @@ Whenever a new Execution Context is pushed in the Call Stack it holds a referenc
 
 ### 5.undefined vs not defined in JS [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
-Undefined is a Special Placeholder which is used to reserve memory for the variables in the memory creation phase. Even before a single line of code is executed JS engine assigns undefined to the variables.
+* Undefined is a Special Placeholder which is used to reserve memory for the variables in the memory creation phase. Even before a single line of code is executed JS engine assigns undefined to the variables.
 
-Not Defined means if we try to console or access any variable which is not declared in the code then we get Not Defined error.
+* Not Defined means if we try to console or access any variable which is not declared in the code then we get Not Defined error.
 
 ### 6. Application Optimization [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
@@ -62,11 +62,11 @@ Manages complex event interactions (debouncing, throttling)
 
 ### 8. Observable  [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
-An Observable is a unique Object similar to a Promise that can help manage async code. Observables are not part of the JavaScript language so we need to rely on a popular Observable library called RxJS. The observables are created using new keyword.
+* An Observable is a unique Object similar to a Promise that can help manage async code. Observables are not part of the JavaScript language so we need to rely on a popular Observable library called RxJS. The observables are created using new keyword.
 
 Observer: 
 
-is a collection of callbacks that knows how to listen to values delivered by the Observable.
+* is a collection of callbacks that knows how to listen to values delivered by the Observable.
 
 
 ### 9. Promise [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
@@ -75,9 +75,22 @@ The promise is created with a callback function that takes two parameters: resol
 
 The promise.then() method is used to handle the promise's fulfillment. The then() method takes a callback function that is called with the value of the fulfilled promise. The promise.catch() method is used to handle the promise's rejection. The catch() method takes a callback function that is called with the reason of the rejected promise.
 
-### Async Await:[^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+### 10. Async Await: [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
 Async await is a modern JavaScript feature used to handle asynchronous operations, providing syntactic sugar over promises by allowing asynchronous code to be written in a synchronous-like manner
+
+### 11. JavaScript Code is executed? [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+
+* A global execution context is created when a JS program is run
+* Execution context is created in two phases - memory creation phase and code execution phase
+* Whenever a function is executed, a new execution context is created
+* The return keyword returns the thread of execution to the line where function was invoked
+* When the function is completely executed, the execution context is deleted
+* JS engine has a call stack to maintain the order of execution of execution context
+
+### 12. 
+
+
 
 
 ### Relative, Absolute [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
