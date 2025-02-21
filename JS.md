@@ -88,7 +88,14 @@ Async await is a modern JavaScript feature used to handle asynchronous operation
 * When the function is completely executed, the execution context is deleted
 * JS engine has a call stack to maintain the order of execution of execution context
 
-### 12. 
+### 12. use strict" in JavaScript
+
+* "use strict"; is a directive in JavaScript that enforces stricter parsing and error handling.
+* It helps catch common coding mistakes and prevents the use of certain bad practices.
+Example:
+`"use strict";`
+`x = 10; // ReferenceError: x is not defined (without `var`, `let`, or `const`)`
+* It is recommended for writing secure and optimized JavaScript code.
 
 
 
@@ -114,13 +121,18 @@ Border
 
 Margin
 
-### Introduction [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+### 21. Introduction [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
-My name is Sudhanshu Kumar, and I have 3.8 years of experience in software development. Currently, I am working with Accenture as an Angular Developer, where I have been involved in designing and developing a wide range of software applications using technologies such as Angular, TypeScript, HTML, CSS, Git, and Jenkins.
+My name is Sudhanshu Kumar, and I have nearly four years of experience in front-end development. Currently, I am working at Accenture as an Angular Developer, where I specialize in designing and developing scalable and high-performing web applications using Angular, TypeScript, HTML, CSS, Git, and Jenkins.
 
-I have gained  experience in building scalable and high-performing web applications. I have had the opportunity to work in agile teams, collaborating closely with cross-functional teams to ensure timely delivery and high-quality solutions. I also support my team in deployment-related activities, helping to ensure smooth and efficient deployment processes.
+Throughout my career, I have worked extensively in agile environments, collaborating closely with cross-functional teams to deliver high-quality solutions within tight deadlines.
 
-I am very excited about the opportunity to contribute to Infosys and further develop my skills in a challenging and dynamic environment
+I am excited about the opportunity at Deloitte, as I believe it will allow me to further enhance my expertise, work on innovative solutions, and contribute meaningfully to the team. I look forward to discussing how my skills and experience align with the role.
 
+### 22. Why leaving the current company. [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+
+I completely understand your concern. My decision to explore new opportunities is not because of any issues with Accenture but rather a strong desire to align my career with a role that best fits my long-term goals. While Accenture has provided me with valuable experience, I realized that the opportunities at Deloitte—especially in terms of challenging projects, technical growth, and long-term career progression—are better aligned with my aspirations.
+
+As for commitment, I want to assure you that I am not someone who frequently switches jobs. My priority is to find a company where I can contribute meaningfully, grow professionally, and stay for the long term. That’s why I have done thorough research about Deloitte’s work culture, projects, and growth opportunities. I am confident that this role is the right fit, and I am fully committed to growing with the company.
 
 
