@@ -86,23 +86,14 @@ The z-index property is used to displace elements on the z-axis i.e in or out of
 
 ### 12. CSS flexbox? [^](https://github.com/Sudhasnhu1k/Testing/wiki/HTML#wiki-pages-box)
 
-It is also called a flexible box model. It is basically a layout model that provides an easy and clean way to arrange items within a container. Flexbox is different from the block model which is vertically biased and the inline which is horizontally biased.
+It is basically a layout model that provides an easy and clean way to arrange items within a container. Flexbox is different from the block model which is vertically biased and the inline which is horizontally biased.
 
 Flexbox was created for small-scale layouts and there’s another standard called grids which are geared more towards larger-scale layouts, It works similar to the way to Twitter bootstrap grid system works. Flexbox is responsive and mobile-friendly. To start with flexbox firstly create a flex container. To create a flex container set the display property to flex.
 
-Syntax:
+![image](https://github.com/user-attachments/assets/3197e757-3e66-45d0-a3aa-77c63d518071)
+![image](https://github.com/user-attachments/assets/4f958b6a-4058-4a11-a965-70b9a3474b70)
+![image](https://github.com/user-attachments/assets/c8ab5af8-156e-428b-a438-659c82afc1bc)
 
-`.main-container {`
-    `display: flex;`
-`}`
-Flex Properties:
-
-* flex-direction
-* flex-wrap
-* flex-flow
-* justify-content
-* align-items
-* align-content
 
 ### 13. flexbox and grid? [^](https://github.com/Sudhasnhu1k/Testing/wiki/HTML#wiki-pages-box)
 
