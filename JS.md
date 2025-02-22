@@ -98,6 +98,9 @@ Example:
 * It is recommended for writing secure and optimized JavaScript code.
 
 
+### 13. == And === [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+
+The “===” operator compares both content and type, whereas “==” compares only content
 
 
 ### Relative, Absolute [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
@@ -129,7 +132,14 @@ Throughout my career, I have worked extensively in agile environments, collabora
 
 I am excited about the opportunity at Deloitte, as I believe it will allow me to further enhance my expertise, work on innovative solutions, and contribute meaningfully to the team. I look forward to discussing how my skills and experience align with the role.
 
-### 22. Why leaving the current company. [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+### 22. Project Details.[^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+
+I am working on a project called "Disney Cruise Lane", which is a travel booking platform for the Disney Cruise Line of ships. The main objective of this project is to enhance the user experience, improve accessibility, and provide a seamless booking process for travelers.
+
+In this project, we focus on making the platform more user-friendly and ensuring smooth navigation for customers. To achieve this, I am using HTML, CSS, JavaScript, and other front-end technologies to build an intuitive and responsive interface. My role involves implementing new features based on client requirements, optimizing the UI for better performance, and ensuring accessibility compliance.
+
+
+### 23. Why leaving the current company. [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
 I completely understand your concern. My decision to explore new opportunities is not because of any issues with Accenture but rather a strong desire to align my career with a role that best fits my long-term goals. While Accenture has provided me with valuable experience, I realized that the opportunities at Deloitte—especially in terms of challenging projects, technical growth, and long-term career progression—are better aligned with my aspirations.
 
