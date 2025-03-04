@@ -75,9 +75,25 @@ The promise is created with a callback function that takes two parameters: resol
 
 The promise.then() method is used to handle the promise's fulfillment. The then() method takes a callback function that is called with the value of the fulfilled promise. The promise.catch() method is used to handle the promise's rejection. The catch() method takes a callback function that is called with the reason of the rejected promise.
 
+* Promise methods
+
+Promise.all - Waits for all promises to resolve. If any promise rejects, the entire result is rejected.
+Promise.race - Returns the first settled (fulfilled/rejected) promise.
+
+Promise.allSettled - Waits for all promises to settle (resolve or reject) and returns their statuses.
+
+Promise.any - Returns the first fulfilled promise, ignoring rejections.
+
 ### 10. Async Await: [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
-Async await is a modern JavaScript feature used to handle asynchronous operations, providing syntactic sugar over promises by allowing asynchronous code to be written in a synchronous-like manner
+async/await is a modern JavaScript feature that simplifies working with asynchronous code. It allows you to write asynchronous code in a synchronous-like manner, making it easier to read, understand, and debug.
+
+Why Use async/await?
+
+Before async/await, JavaScript developers handled asynchronous code using:
+Callbacks (led to callback hell)
+Promises (better, but still required .then() chaining)
+How async/await works - Declaring a function as async makes it return a promise automatically even if it is returning a simple value.
 
 ### 11. JavaScript Code is executed? [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
