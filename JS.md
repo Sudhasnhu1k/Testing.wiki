@@ -84,6 +84,25 @@ Promise.allSettled - Waits for all promises to settle (resolve or reject) and re
 
 Promise.any - Returns the first fulfilled promise, ignoring rejections.
 
+### 9.1 Promise vs Observable [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+
+
+Promises execute immediately on creation. Promises are eager
+
+Promises emit single value
+
+Promise don't have operators
+
+Promise can't be cancel
+
+Observables are declarative; computation does not start until subscription. Its Lazy
+
+Emits multiple values over a period of time
+
+Observables provides operatos like map, filter, reduce, retry, that is useful for complex transformation
+
+Observables can be cancel using unscribe method
+
 ### 10. Async Await: [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
 async/await is a modern JavaScript feature that simplifies working with asynchronous code. It allows you to write asynchronous code in a synchronous-like manner, making it easier to read, understand, and debug.
