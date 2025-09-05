@@ -163,17 +163,13 @@ Fixed: Positioned relative to the viewport and doesn’t scroll.
 
 ### 15. Introduction [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
-My name is Sudhanshu Kumar, and I have nearly four years of experience in front-end development. Currently, I am working at Accenture as an Angular Developer, where I specialize in designing and developing scalable and high-performing web applications using Angular, TypeScript, HTML, CSS, Git, and Jenkins.
+Hi, I am Sudhanshu Kumar. Thank you for this opportunity. I am a Frontend Developer with 4.5 years of experience, specializing in Angular, TypeScript, HTML, and CSS. I have been part of Agile teams, contributing to the design and development of scalable web applications, as well as supporting deployment activities. I am a quick learner with strong analytical and interpersonal skills, which help me adapt to new technologies and collaborate effectively with my team. I always aim to deliver quality work within timelines to meet business and customer expectations.
 
-Throughout my career, I have worked extensively in agile environments, collaborating closely with cross-functional teams to deliver high-quality solutions within tight deadlines.
-
-I am excited about the opportunity at Deloitte, as I believe it will allow me to further enhance my expertise, work on innovative solutions, and contribute meaningfully to the team. I look forward to discussing how my skills and experience align with the role.
+I am excited about the opportunity at Cybage, as I believe it will allow me to further enhance my expertise, work on innovative solutions, and contribute meaningfully to the team. I look forward to discussing how my skills and experience align with the role.
 
 ### 16. Project Details.[^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
-I am working on a project called "Disney Cruise Lane", which is a travel booking platform for the Disney Cruise Line of ships. The main objective of this project is to enhance the user experience, improve accessibility, and provide a seamless booking process for travelers.
-
-In this project, we focus on making the platform more user-friendly and ensuring smooth navigation for customers. To achieve this, I am using HTML, CSS, JavaScript, and other front-end technologies to build an intuitive and responsive interface. My role involves implementing new features based on client requirements, optimizing the UI for better performance, and ensuring accessibility compliance.
+In my current project, I am working for the AFS client, University-level management portal. The main goal is to digitalize and simplify the way university-related information is handled. My role was focused on frontend development using Angular, TypeScript, HTML, and CSS. I am responsible for creating responsive and user-friendly modules, integrating REST APIs for real-time data, and ensuring smooth performance. Since we followed Agile methodology, I also contributed to sprint activities and supported deployment tasks. Currently I am leading the 8 member team as my lead is on medical leave.
 
 
 ### 17. Why leaving the current company. [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
