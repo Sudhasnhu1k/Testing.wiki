@@ -25,12 +25,12 @@ Currying is a functional programming technique that involves breaking down a fun
 Memorization in JavaScript is a technique used to optimize functions by caching the results of expensive function calls and returning the cached result when the same inputs occur again. 
 
 
-### Event Loop [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+### 1.1 Event Loop [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
 ![1000126711](https://github.com/user-attachments/assets/41eb5155-83c5-494e-b2af-29bfa53ff2ce)
 
 
-### Call, Bind, Apply  [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+### 1.2 Call, Bind, Apply  [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
 ![1000126710](https://github.com/user-attachments/assets/d4d6dc7c-9a18-44bf-9224-74de42a4d86f)
 
