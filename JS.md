@@ -35,6 +35,8 @@ Lexical Environment of its parent is the scope where a function is physically pr
 Whenever a new Execution Context is pushed in the Call Stack it holds a reference to the Lexical Environment of its parent, i.e. the execution context(EC) memory from where it was invoked.
 
 ### 4. Let, Var, Const [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+<img width="1616" height="648" alt="image" src="https://github.com/user-attachments/assets/c2b6ae64-3f8e-4876-b41c-8e8f6d66d999" />
+
 
 
 ### 5.undefined vs not defined in JS [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
@@ -77,16 +79,18 @@ The promise.then() method is used to handle the promise's fulfillment. The then(
 
 * Promise methods
 
-Promise.all - Waits for all promises to resolve. If any promise rejects, the entire result is rejected.
-Promise.race - Returns the first settled (fulfilled/rejected) promise.
+* Promise.all - Waits for all promises to resolve. If any promise rejects, the entire result is rejected.
 
-Promise.allSettled - Waits for all promises to settle (resolve or reject) and returns their statuses.
+* Promise.race - Returns the first settled (fulfilled/rejected) promise.
 
-Promise.any - Returns the first fulfilled promise, ignoring rejections.
+* Promise.allSettled - Waits for all promises to settle (resolve or reject) and returns their statuses.
+
+* Promise.any - Returns the first fulfilled promise, ignoring rejections.
+
 
 ### 9.1 Promise vs Observable [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
-
+* Promise 
 Promises execute immediately on creation. Promises are eager
 
 Promises emit single value
@@ -95,6 +99,7 @@ Promise don't have operators
 
 Promise can't be cancel
 
+* Observable 
 Observables are declarative; computation does not start until subscription. Its Lazy
 
 Emits multiple values over a period of time
@@ -138,7 +143,7 @@ Example:
 The “===” operator compares both content and type, whereas “==” compares only content
 
 
-### Relative, Absolute [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+### 14. Relative, Absolute [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
 Relative: Positioned relative to its normal position.
 
@@ -146,20 +151,8 @@ Absolute: Positioned relative to the nearest positioned ancestor.
 
 Fixed: Positioned relative to the viewport and doesn’t scroll.
 
-### What is the box model in CSS?[^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
-
-Describes how an element’s size is calculated using:
-
-Content
-
-Padding
-
-Border
-
-Margin
-
-### 21. Introduction [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+### 15. Introduction [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
 My name is Sudhanshu Kumar, and I have nearly four years of experience in front-end development. Currently, I am working at Accenture as an Angular Developer, where I specialize in designing and developing scalable and high-performing web applications using Angular, TypeScript, HTML, CSS, Git, and Jenkins.
 
@@ -167,14 +160,14 @@ Throughout my career, I have worked extensively in agile environments, collabora
 
 I am excited about the opportunity at Deloitte, as I believe it will allow me to further enhance my expertise, work on innovative solutions, and contribute meaningfully to the team. I look forward to discussing how my skills and experience align with the role.
 
-### 22. Project Details.[^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+### 16. Project Details.[^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
 I am working on a project called "Disney Cruise Lane", which is a travel booking platform for the Disney Cruise Line of ships. The main objective of this project is to enhance the user experience, improve accessibility, and provide a seamless booking process for travelers.
 
 In this project, we focus on making the platform more user-friendly and ensuring smooth navigation for customers. To achieve this, I am using HTML, CSS, JavaScript, and other front-end technologies to build an intuitive and responsive interface. My role involves implementing new features based on client requirements, optimizing the UI for better performance, and ensuring accessibility compliance.
 
 
-### 23. Why leaving the current company. [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+### 17. Why leaving the current company. [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
 I completely understand your concern. My decision to explore new opportunities is not because of any issues with Accenture but rather a strong desire to align my career with a role that best fits my long-term goals. While Accenture has provided me with valuable experience, I realized that the opportunities at Deloitte—especially in terms of challenging projects, technical growth, and long-term career progression—are better aligned with my aspirations.
 
