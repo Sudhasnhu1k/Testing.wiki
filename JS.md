@@ -24,6 +24,10 @@ Currying is a functional programming technique that involves breaking down a fun
 
 Memorization in JavaScript is a technique used to optimize functions by caching the results of expensive function calls and returning the cached result when the same inputs occur again. 
 
+### Event delegation [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+
+Event delegation is a technique where you attach a single event listener to a parent element, and that event listener handles events occurring on its child elements. It helps optimize performance and reduce memory consumption.
+
 
 ### 1.1 Event Loop [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
