@@ -115,3 +115,47 @@ Alignment:
 ### 14. @keframes used for? [^](https://github.com/Sudhasnhu1k/Testing/wiki/HTML#wiki-pages-box)
 
 Keyframes are the foundations with the help of which CSS Animations works. They define the display of the animation at the respective stages of its whole duration. For example: In the following code, the paragraph changes its color with time. At 0% completion, it is red, at 50% completion it is of orange color and at full completion i.e. at 100%, it is brown.
+
+### 15. Relative, Absolute  [^](https://github.com/Sudhasnhu1k/Testing/wiki/HTML#wiki-pages-box)
+
+Static: The default value. Elements are positioned according to the normal flow of the document and are not affected by top, bottom, left, or right properties.
+
+Relative: The element remains in the normal flow, but its final position is offset relative to its original position. Other elements on the page behave as if the element were still in its original location, so the offset might cause it to overlap other content.
+
+Absolute: The element is removed entirely from the normal document flow. It is then positioned relative to its nearest positioned ancestor (an ancestor with a position other than static). If no positioned ancestor exists, it is positioned relative to the initial containing block (the viewport). The space the element would have occupied is closed up, and surrounding elements flow as if it were not there.
+
+Fixed: This value is similar to absolute, but the element is always positioned relative to the browser's viewport. It stays in the same place on the screen even when the user scrolls the page. This is often used for persistent headers or footers.
+
+### 16. SOLID Principle  [^](https://github.com/Sudhasnhu1k/Testing/wiki/HTML#wiki-pages-box)
+
+SOLID Principles
+
+SOLID is a set of five object-oriented design principles that help developers write clean, maintainable, and scalable code.
+
+SOLID principles make applications easier to maintain, test, and scale.
+
+S- Single Responsibility Principle (SRP)
+
+A class or component should have only one reason to change.
+
+Example (Frontend): A component should either handle UI rendering or business logic not both.
+
+0 Open/Closed Principle (OCP)
+
+Code should be open for extension but closed for modification.
+
+We should be able to add new features without modifying existing tested code.
+
+L- Liskov Substitution Principle (LSP)
+
+A derived class should be replaceable for its base class without breaking functionality.
+
+I Interface Segregation. Principle (ISP)
+
+Avoid large, general-purpose interfaces. Instead, we should use small, specific ones.
+
+D Dependency Inversion Principle (DIP)
+
+High-level modules should not depend on low-level modules. Both should depend on abstractions.
+
+In Angular, this is commonly achieved using Dependency Injection.
