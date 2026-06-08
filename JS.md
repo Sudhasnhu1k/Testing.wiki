@@ -179,7 +179,7 @@ Callbacks (led to callback hell)
 Promises (better, but still required .then() chaining)
 How async/await works - Declaring a function as async makes it return a promise automatically even if it is returning a simple value.
 
-# NgRX:
+# 16. NgRX [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 It is a framework for building reactive applications in Angular by managing global and local state. It implements the Redux pattern using RxJS and Angular Signals, ensuring a predictable, unidirectional data flow that is ideal for large-scale enterprise applications.
 
 Best for global state shared across multiple features. It relies on a unidirectional data flow composed of five main elements:
