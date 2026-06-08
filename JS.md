@@ -78,12 +78,12 @@ Whenever a new Execution Context is pushed in the Call Stack it holds a referenc
 * Not Defined means if we try to console or access any variable which is not declared in the code then we get Not Defined error.
 
 
-### 10. RxJS (Reactive Extensions for JavaScript) [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
+# 10. RxJS (Reactive Extensions for JavaScript) [^](https://github.com/Sudhasnhu1k/Testing/wiki/JS#wiki-pages-box)
 
 A library for reactive programming using observables, which makes it easier to handle asynchronous data streams like user inputs, HTTP requests, or real-time updates.
 Manages complex event interactions (debouncing, throttling)
 
-### 11. Operator RxJS:
+## 11. Operator RxJS:
 
 * switchMap:
 Cancels the previous API call if a new one is triggered.
@@ -179,7 +179,16 @@ Callbacks (led to callback hell)
 Promises (better, but still required .then() chaining)
 How async/await works - Declaring a function as async makes it return a promise automatically even if it is returning a simple value.
 
+# NgRX:
+It is a framework for building reactive applications in Angular by managing global and local state. It implements the Redux pattern using RxJS and Angular Signals, ensuring a predictable, unidirectional data flow that is ideal for large-scale enterprise applications.
 
+Best for global state shared across multiple features. It relies on a unidirectional data flow composed of five main elements:
+
+* Store: A single, immutable database in the client that serves as the single source of truth.
+* Actions: Unique events dispatched by components or services that express what happened (e.g., [Book List] Load Books).
+* Reducers: Pure functions that listen to actions and return a new, updated state.
+* Selectors: Pure functions used to slice and query specific pieces of data from the store.
+* Effects: Side-effect model utilizing RxJS to isolate asynchronous operations (like API fetching) from components.
 
 ### 16. use strict" in JavaScript
 
